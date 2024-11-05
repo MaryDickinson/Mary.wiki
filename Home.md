@@ -1,0 +1,89 @@
+# **Programming Portfolio**
+
+Welcome to my programming portfolio, it should provide a general overview of my work and skills across R, Python, and MATLAB. Each section highlights key projects, methodologies and tools I have used to solve hypothetical and real-world problems. Please feel free to explore the projects and reach out with any questions!
+
+
+***
+
+## Table of Contents
+
+**1.** [Overview of Skills](https://github.com/MaryDickinson/Mary/wiki/_new#overview-of-skills)
+
+**2.** [Projects](https://github.com/MaryDickinson/Mary/wiki/_new#projects)
+
+**3.** [R Projects](https://github.com/MaryDickinson/Mary/wiki/_new#r-projects)
+
+**4.** [Python Projects](https://github.com/MaryDickinson/Mary/wiki/_new#python-projects)
+
+**5.** [MATLAB Projects](https://github.com/MaryDickinson/Mary/wiki/_new#matlab-projects)
+
+**6.** [Technical Skills](https://github.com/MaryDickinson/Mary/wiki/_new#technical-skills)
+
+**7.** [Contact Information](https://github.com/MaryDickinson/Mary/wiki/_new#contact-information)
+
+
+***
+
+## **Overview of Skills**
+Through my undergraduate degree in Neuroscience and Psychology and research placement, I have gained a strong foundation in data analysis, data visualisation and machine learning. My experience with R, Python and MATLAB has provided me with the following skillset: 
+
+**Data Cleaning and Preprocessing:** Handling missing data, feature engineering and data transformation.
+
+**Exploratory Data Analysis (EDA):** Statistical analysis and visualisation methods to understand data patterns and distributions within research.
+
+**Machine Learning Algorithms:** Developing and deploying models for regression, classification, clustering and deep learning.
+
+**Model Evaluation:** Understanding and applying metrics, such as accuracy, precision, recall, ROC-AUC and cross-validation to assess model performance.
+
+**Visualisation:** Creating insightful visualisations and generating images with packages like ggplot2 (R), Matplotlib/Seaborn (Python), and MATLAB plotting functions.
+
+***
+
+## **Projects**
+
+***
+
+### **R Projects**
+
+***
+
+### **Python Projects**
+
+***
+
+### **MATLAB Projects**
+
+***
+
+## **Technical Skills**
+
+Here is an overview of my technical skills across R, Python, and MATLAB:
+
+### **Programming Languages:**
+
+**R:** dplyr, ggplot2, caret and tidyverse.
+
+**Python:** pandas, numpy, scikit-learn, TensorFlow and Keras.
+
+**MATLAB:** Signal Processing Toolbox, Image Processing Toolbox and EEGLAB Toolbox. 
+
+### **Data Science & Machine Learning:**
+
+**Statistical Analysis:** EDA, data cleaning and statistical analysis.
+
+**Machine Learning:** Supervised and unsupervised learning and deep learning.
+
+**Visualization:** Matplotlib, Seaborn, ggplot2 and MATLAB plotting. 
+
+***
+
+## **Contact Information**
+
+If you have any questions about my projects or would like to discuss potential collaborations, please feel free to contact me! 
+
+**Email:** dickinsonm@mail.com
+
+**LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mary-dickinson-497b32251/)
+
+**GitHub:** [GitHub](https://github.com/MaryDickinson)
+
