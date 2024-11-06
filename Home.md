@@ -41,9 +41,33 @@ Through my undergraduate degree in Neuroscience and Psychology and research plac
 
 ## **Projects**
 
-***
-
 ### **R Projects**
+
+**[Analysis of Variance](https://github.com/MaryDickinson/Mary/tree/main/R_scripts/ANOVA)**
+
+**Objective:** Demonstrates use of Factorial, Mixed and Bayes ANOVAs in a variety of contexts. 
+
+**Techniques Used:** Creating hypotheses, data cleaning, EDA, visualising data, ANOVA analysis, testing assumptions and reporting results.
+
+**Key Tools:** dplyr, ggplot2, ez, rstatix, psych and BayesFactor. 
+
+
+**[Linear Mixed Models](https://github.com/MaryDickinson/Mary/tree/main/R_scripts/LMM)**
+
+**Objective:** Demonstrates use of LMM in a hypothetical sales context, comparing a random intercept-only model to a random-intercept and random-slope model. 
+
+**Techniques Used:** Creating hypotheses, data cleaning, EDA, visualising data, linear mixed effects analysis, testing assumptions and reporting results.
+
+**Key Tools:** dplyr, ggplot2, ez, rstatix, psych, ggpubr and corrplot. 
+
+
+**[Regression](https://github.com/MaryDickinson/Mary/tree/main/R_scripts/Regression)**
+
+**Objective:** Demonstrates use of Regression and Bayes Regression in hypothetical contexts.
+
+**Techniques Used:** Creating hypotheses, data cleaning, EDA, visualising data, Regression modelling, testing assumptions and reporting results.
+
+**Key Tools:** dplyr, ggplot2, ez, rstatix, psych, ggpubr and corrplot. 
 
 ***
 
@@ -63,7 +87,7 @@ Here is an overview of my technical skills across R, Python, and MATLAB:
 
 **R:** dplyr, ggplot2, caret and tidyverse.
 
-**Python:** pandas, numpy, scikit-learn, TensorFlow and Keras.
+**Python:** pandas, numpy, scikit-learn, torch, monai, TensorFlow and Keras.
 
 **MATLAB:** Signal Processing Toolbox, Image Processing Toolbox and EEGLAB Toolbox. 
 
