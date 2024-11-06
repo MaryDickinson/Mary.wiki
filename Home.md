@@ -77,6 +77,23 @@ Through my undergraduate degree in Neuroscience and Psychology and research plac
 
 ### **MATLAB Projects**
 
+**[General Practice](https://github.com/MaryDickinson/Mary/tree/main/MATLAB/Practice)**
+
+**Objective:** Demonstrates comprehensive foundation in applied mathematical and computational skills, specifically tailored to neuroscience and bioengineering contexts.  
+
+**Techniques Used:** % Linear equations, derivatives, drug decay, loops, if statements, creating functions, learning reward tasks, signal processing, feature extraction, simulated EEG signal processing and time-series analysis. 
+
+**Key Tools:** MATLAB base library.
+
+
+**[Neuron Visualisation](https://github.com/MaryDickinson/Mary/tree/main/MATLAB/Neuron%20Visualisation)**
+
+**Objective:** Demonstrates ability to create customized and insightful visualizations that allow for a deeper understanding of data.
+
+**Techniques Used:** % Data loading, preprocessing, colour plotting, spike density plotting, figure organisation, visual enhancements and file saving. 
+
+**Key Tools:** MATLAB base library.
+
 ***
 
 ## **Technical Skills**
