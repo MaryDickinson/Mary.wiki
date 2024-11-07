@@ -7,19 +7,19 @@ Welcome to my programming portfolio, it should provide a general overview of my 
 
 ## Table of Contents
 
-**1.** [Overview of Skills](https://github.com/MaryDickinson/Mary/wiki/_new#overview-of-skills)
+**1.** [Overview of Skills](https://github.com/MaryDickinson/Mary/wiki#overview-of-skills)
 
-**2.** [Projects](https://github.com/MaryDickinson/Mary/wiki/_new#projects)
+**2.** [Projects](https://github.com/MaryDickinson/Mary/wiki#projects)
 
-**3.** [R Projects](https://github.com/MaryDickinson/Mary/wiki/_new#r-projects)
+**3.** [R Projects](https://github.com/MaryDickinson/Mary/wiki#r-projects)
 
-**4.** [Python Projects](https://github.com/MaryDickinson/Mary/wiki/_new#python-projects)
+**4.** [Python Projects](https://github.com/MaryDickinson/Mary/wiki#python-projects)
 
-**5.** [MATLAB Projects](https://github.com/MaryDickinson/Mary/wiki/_new#matlab-projects)
+**5.** [MATLAB Projects](https://github.com/MaryDickinson/Mary/wiki#matlab-projects)
 
-**6.** [Technical Skills](https://github.com/MaryDickinson/Mary/wiki/_new#technical-skills)
+**6.** [Technical Skills](https://github.com/MaryDickinson/Mary/wiki#technical-skills)
 
-**7.** [Contact Information](https://github.com/MaryDickinson/Mary/wiki/_new#contact-information)
+**7.** [Contact Information](https://github.com/MaryDickinson/Mary/wiki#contact-information)
 
 
 ***
