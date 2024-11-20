@@ -73,6 +73,15 @@ Through my undergraduate degree in Neuroscience and Psychology and research plac
 
 ### **Python Projects**
 
+**[Classification](https://github.com/MaryDickinson/Mary/tree/main/Python/Machine%20Learning/Classification)** 
+
+**Objective:** Experiments with classification modelling using machine learning approaches, specifically tailored to neuroscience and bioengineering contexts.  
+
+**Techniques Used:** % Regression, support vector machines, random forest models, deep neural network, ensemble models and model evaluation. 
+
+**Key Tools:** Spyder, Jupyter Notebook, numpy, pandas, matplotlib.pyplot, seaborn, sklearn and tensorflow. 
+
+
 ***
 
 ### **MATLAB Projects**
