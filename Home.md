@@ -1,6 +1,6 @@
 # **Programming Portfolio**
 
-Welcome to my programming portfolio, it should provide a general overview of my work and skills across R, Python, and MATLAB. Each section highlights key projects, methodologies and tools I have used to solve hypothetical and real-world problems. Please feel free to explore the projects and reach out with any questions!
+Welcome to my programming portfolio, it should provide a general overview of my work and skills across R, Python, and MATLAB. Each section highlights key projects, methodologies and tools I have used to solve hypothetical and real-world problems. Please feel free to explore the projects and reach out with any questions.
 
 
 ***
@@ -131,7 +131,7 @@ Here is an overview of my technical skills across R, Python, and MATLAB:
 
 If you have any questions about my projects or would like to discuss potential collaborations, please feel free to contact me! 
 
-**Email:** dickinsonm@mail.com
+**Email:** dickinsonmary@icloud.com
 
 **LinkedIn:** [LinkedIn](https://www.linkedin.com/in/mary-dickinson-497b32251/)
 
